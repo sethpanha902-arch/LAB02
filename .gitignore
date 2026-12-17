@@ -1,0 +1,17 @@
+target/
+.idea/
+.vscode/
+*.iml
+
+.DS_Store
+Thumbs.db
+
+*.log
+
+# Local database files
+database/*.db
+database/*.db-shm
+database/*.db-wal
+
+# Temporary files
+*.tmp
